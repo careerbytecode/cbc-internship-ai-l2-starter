@@ -1,0 +1,3 @@
+# Colab has these already. On a laptop: pip install -r requirements.txt
+pandas>=2.0
+scikit-learn>=1.3
